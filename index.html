@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ТЖБ №2 · Геометрия · 7Ә — мұғалімге арналған нұсқа</title>
+<style>
+  :root{--ink:#1b1f2a;--muted:#5b6170;--line:#d7dae0;--bg:#f6f5f1;--accent:#1f3a63;--soft:#e8edf5;--ok:#1f6b3a;--okbg:#e7f3ea}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.5}
+  .wrap{max-width:900px;margin:0 auto;padding:16px 14px 60px}
+  h1,h2,h3{font-family:"Times New Roman",Georgia,serif;margin:0}
+  .card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:20px;margin-bottom:16px}
+  .head{text-align:center;border-bottom:2px solid var(--accent);padding-bottom:12px;margin-bottom:14px}
+  .head .kind{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .head h1{color:var(--accent);font-size:28px;margin:4px 0}
+  .meta{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:15px}
+  .meta dt{color:var(--muted)} .meta dd{margin:0}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .tabs button{font:inherit;padding:8px 16px;border:1px solid #b9bec8;background:#fff;border-radius:4px;cursor:pointer}
+  .tabs button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  h2.sec{font-size:21px;color:var(--accent);margin:4px 0 12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  th,td{border:1px solid #c9cdd5;padding:6px 8px;vertical-align:top}
+  th{background:#f1f2f5;font-weight:normal;color:var(--muted);text-align:center}
+  td.c{text-align:center}
+  .ru{font-style:italic;color:#4a5060}
+  .task{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin-bottom:14px;page-break-inside:avoid}
+  .task-h{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:5px;margin-bottom:8px}
+  .task-h h3{color:var(--accent);font-size:19px}
+  .task-h .pts{font-size:14px;color:var(--muted)}
+  .goal{font-size:14px;color:var(--muted);margin:0 0 6px}
+  .figbox{text-align:center;margin:8px 0}
+  svg.fig{width:100%;height:auto}
+  svg.fig .lb{font:italic 17px "Times New Roman",serif;fill:#1b1f2a}
+  svg.fig .vl{font:15px "Times New Roman",serif;fill:#1b1f2a}
+  svg.fig .sb{font-size:11px}
+  .part{border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
+  .opts{list-style:none;margin:6px 0 0;padding:0}
+  .opts li{padding:5px 10px;border:1px solid var(--line);border-radius:4px;margin:4px 0;color:var(--muted)}
+  .opts li.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok);font-weight:bold}
+  .opts li.ok::before{content:"✓ "}
+  .ans{display:inline-block;margin-top:6px;padding:4px 12px;border:1px solid var(--ok);background:var(--okbg);color:var(--ok);font-weight:bold;border-radius:4px}
+  .fill{color:var(--ok);font-weight:bold;border-bottom:2px solid var(--ok);padding:0 3px}
+  .sol{margin-top:10px;border-left:3px solid var(--accent);background:#f7f9fc;padding:8px 12px}
+  .sol b.t{color:var(--accent)}
+  .sol p{margin:4px 0}
+  .desc{margin-top:10px;font-size:14.5px}
+  .desc td:last-child{width:60px;text-align:center}
+  .btn{font:inherit;padding:8px 16px;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:4px;cursor:pointer}
+  .vtitle{font-size:24px;color:var(--accent);text-align:center;margin:22px 0 12px}
+  @media print{
+    body{background:#fff;font-size:13px} .noprint{display:none!important}
+    .card,.task{border-color:#bbb} .vblock{page-break-before:always} .vblock:first-of-type{page-break-before:auto}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="head">
+      <div class="kind">Тоқсандық жиынтық бағалау · мұғалімге арналған нұсқа</div>
+      <h1>ТЖБ №2 · Геометрия · 7Ә</h1>
+      <div>Тақырып: «Үшбұрыштар» · ІІ тоқсан</div>
+    </div>
+    <dl class="meta">
+      <dt>Уақыты:</dt><dd>40 минут</dd>
+      <dt>Ең жоғары балл:</dt><dd>20 балл (10 тапсырма)</dd>
+      <dt>Мұғалім:</dt><dd>математика пәнінің мұғалімі – Кунгозин Даулет Багдашұлы</dd>
+      <dt>Құрамы:</dt><dd>бағалау критерийлері мен дескрипторлар, жауаптар кілті, тапсырмалардың шешімі <span class="ru">(критерии и дескрипторы, ключ, разбор решений)</span></dd>
+    </dl>
+    <div class="tabs noprint">
+      <button data-v="1" class="on">1-нұсқа</button>
+      <button data-v="2">2-нұсқа</button>
+      <button data-v="0">Екі нұсқа (басып шығаруға)</button>
+      <button class="btn" onclick="window.print()" style="margin-left:auto">🖨 Басып шығару</button>
+    </div>
+  </div>
+  <div id="out"></div>
+</div>
+
+<script>
+const INK = '#1b1f2a';
+const D2R = Math.PI/180;
+const P = (x,y)=>({x,y});
+const add=(a,b)=>P(a.x+b.x,a.y+b.y), sub=(a,b)=>P(a.x-b.x,a.y-b.y), mul=(a,k)=>P(a.x*k,a.y*k);
+const len=a=>Math.hypot(a.x,a.y), unit=a=>{const l=len(a)||1;return P(a.x/l,a.y/l);};
+const mid=(a,b)=>P((a.x+b.x)/2,(a.y+b.y)/2), lerp=(a,b,t)=>P(a.x+(b.x-a.x)*t,a.y+(b.y-a.y)*t);
+const cen=(...p)=>P(p.reduce((s,q)=>s+q.x,0)/p.length,p.reduce((s,q)=>s+q.y,0)/p.length);
+const dist=(a,b)=>len(sub(a,b));
+const f2=n=>+n.toFixed(2);
+function foot(p,a,b){const ab=sub(b,a);const t=((p.x-a.x)*ab.x+(p.y-a.y)*ab.y)/(ab.x*ab.x+ab.y*ab.y);return lerp(a,b,t);}
+/* A=(0,0), C=(base,0), B жоғарыда; a — A бұрышы, c — C бұрышы */
+function tri(a,c,base){const b=180-a-c;const AB=base*Math.sin(c*D2R)/Math.sin(b*D2R);
+  return {A:P(0,0),C:P(base,0),B:P(AB*Math.cos(a*D2R),-AB*Math.sin(a*D2R))};}
+const SUB1 = '<tspan class="sb" dy="5">1</tspan>';
+
+class Fig{
+  constructor(){this.s=[];this.pts=[];}
+  _p(...a){this.pts.push(...a);}
+  seg(a,b,o={}){this._p(a,b);this.s.push(`<line x1="${f2(a.x)}" y1="${f2(a.y)}" x2="${f2(b.x)}" y2="${f2(b.y)}" stroke="${INK}" stroke-width="${o.w||1.8}"${o.dash?' stroke-dasharray="6 4"':''} stroke-linecap="round"/>`);return this;}
+  poly(arr){this._p(...arr);this.s.push(`<polygon points="${arr.map(p=>f2(p.x)+','+f2(p.y)).join(' ')}" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round"/>`);return this;}
+  dot(p){this.s.push(`<circle cx="${f2(p.x)}" cy="${f2(p.y)}" r="2.6" fill="${INK}"/>`);return this;}
+  label(p,t,away,d=16){let off;
+    if(away && away.x!==undefined) off=mul(unit(sub(p,away)),d); else off=P(away?away[0]:0,away?away[1]:0);
+    const q=add(p,off);this._p(P(q.x-9,q.y-10),P(q.x+9,q.y+10));
+    this.s.push(`<text class="lb" x="${f2(q.x)}" y="${f2(q.y)}" text-anchor="middle" dominant-baseline="central">${t}</text>`);return this;}
+  txt(q,t){this._p(P(q.x-16,q.y-9),P(q.x+16,q.y+9));
+    this.s.push(`<text class="vl" x="${f2(q.x)}" y="${f2(q.y)}" text-anchor="middle" dominant-baseline="central">${t}</text>`);return this;}
+  ticks(a,b,n=1){const m=mid(a,b),u=unit(sub(b,a)),nr=P(-u.y,u.x);
+    for(let i=0;i<n;i++){const c=add(m,mul(u,(i-(n-1)/2)*5));const p1=add(c,mul(nr,6)),p2=add(c,mul(nr,-6));
+      this.s.push(`<line x1="${f2(p1.x)}" y1="${f2(p1.y)}" x2="${f2(p2.x)}" y2="${f2(p2.y)}" stroke="${INK}" stroke-width="1.6"/>`);}return this;}
+  arc(V,a,b,n=1,r=22,tick=false){const t1=Math.atan2(a.y-V.y,a.x-V.x);let d=Math.atan2(b.y-V.y,b.x-V.x)-t1;
+    while(d>Math.PI)d-=2*Math.PI;while(d<=-Math.PI)d+=2*Math.PI;
+    for(let i=0;i<n;i++){const R=r+i*4.5;const s=P(V.x+R*Math.cos(t1),V.y+R*Math.sin(t1)),e=P(V.x+R*Math.cos(t1+d),V.y+R*Math.sin(t1+d));
+      this.s.push(`<path d="M${f2(s.x)} ${f2(s.y)} A${R} ${R} 0 0 ${d>0?1:0} ${f2(e.x)} ${f2(e.y)}" fill="none" stroke="${INK}" stroke-width="1.4"/>`);}
+    if(tick){const tm=t1+d/2;const p1=P(V.x+(r-5)*Math.cos(tm),V.y+(r-5)*Math.sin(tm)),p2=P(V.x+(r+5)*Math.cos(tm),V.y+(r+5)*Math.sin(tm));
+      this.s.push(`<line x1="${f2(p1.x)}" y1="${f2(p1.y)}" x2="${f2(p2.x)}" y2="${f2(p2.y)}" stroke="${INK}" stroke-width="1.4"/>`);}
+    return this;}
+  angText(V,a,b,t,r=40){const bis=unit(add(unit(sub(a,V)),unit(sub(b,V))));return this.txt(add(V,mul(bis,r)),t);}
+  right(V,a,b,s=11){const u=mul(unit(sub(a,V)),s),w=mul(unit(sub(b,V)),s);const p1=add(V,u),p2=add(p1,w),p3=add(V,w);
+    this.s.push(`<polyline points="${f2(p1.x)},${f2(p1.y)} ${f2(p2.x)},${f2(p2.y)} ${f2(p3.x)},${f2(p3.y)}" fill="none" stroke="${INK}" stroke-width="1.4"/>`);return this;}
+  render(maxW=360,pad=8){const xs=this.pts.map(p=>p.x),ys=this.pts.map(p=>p.y);
+    const x0=Math.min(...xs)-pad,y0=Math.min(...ys)-pad,w=Math.max(...xs)-x0+pad,h=Math.max(...ys)-y0+pad;
+    return `<svg class="fig" xmlns="http://www.w3.org/2000/svg" viewBox="${f2(x0)} ${f2(y0)} ${f2(w)} ${f2(h)}" style="max-width:${Math.round(Math.min(maxW,w*1.2))}px">${this.s.join('')}</svg>`;}
+}
+
+/* ---------- Суреттер ---------- */
+function fig1(v){ // үшбұрыш түрі (бұрыштары бойынша)
+  const ang=v===1?[30,110,40]:[50,60,70];
+  const {A,B,C}=v===1?tri(30,40,280):tri(50,70,230); const G=cen(A,B,C); const f=new Fig();
+  f.poly([A,B,C]).label(A,'A',G).label(B,'B',G).label(C,'C',G);
+  f.arc(A,C,B,1,24).angText(A,C,B,ang[0]+'°',v===1?62:48);
+  f.arc(B,A,C,1,18).angText(B,A,C,ang[1]+'°',40);
+  f.arc(C,A,B,1,24).angText(C,A,B,ang[2]+'°',v===1?56:46);
+  return f.render(380);
+}
+function fig2(v){ // медиана, биссектриса, биіктік
+  const {A,B,C}=tri(62,52,290); const G=cen(A,B,C); const f=new Fig();
+  const AB=dist(A,B),BC=dist(B,C),CA=dist(C,A);
+  f.poly([A,B,C]).label(A,'A',G).label(B,'B',G).label(C,'C',G);
+  let D,E,F;
+  if(v===1){
+    D=mid(B,C); E=lerp(A,C,AB/(AB+BC)); F=foot(C,A,B);
+    f.seg(A,D).ticks(B,D,1).ticks(D,C,1);
+    f.seg(B,E).arc(B,A,E,1,30,true).arc(B,E,C,1,30,true);
+    f.seg(C,F).right(F,A,C);
+  }else{
+    D=foot(A,B,C); E=mid(A,C); F=lerp(A,B,CA/(CA+BC));
+    f.seg(A,D).right(D,C,A);
+    f.seg(B,E).ticks(A,E,2).ticks(E,C,2);
+    f.seg(C,F).arc(C,A,F,1,34,true).arc(C,F,B,1,34,true);
+  }
+  f.dot(D).dot(E).dot(F).label(D,'D',G).label(E,'E',G).label(F,'F',G);
+  return f.render(400);
+}
+function fig4(kind){ // үшбұрыштар теңдігі белгілері
+  const t=tri(58,47,170); const mir=p=>P(410-p.x,p.y);
+  const T=[t,{A:mir(t.A),B:mir(t.B),C:mir(t.C)}]; const f=new Fig();
+  T.forEach((q,i)=>{const {A,B,C}=q;const G=cen(A,B,C);const s=i?SUB1:'';
+    f.poly([A,B,C]).label(A,'A'+s,G).label(B,'B'+s,G).label(C,'C'+s,G);
+    if(kind==='SAS'){f.ticks(A,B,1).ticks(A,C,2).arc(A,C,B,1,22);}
+    if(kind==='ASA'){f.ticks(A,C,1).arc(A,C,B,1,22).arc(C,A,B,2,20);}
+    if(kind==='SSS'){f.ticks(A,B,1).ticks(B,C,2).ticks(A,C,3);}
+    if(kind==='SAS_B'){f.ticks(B,A,1).ticks(B,C,2).arc(B,A,C,1,20);}
+  });
+  return f.render(420);
+}
+function fig5(v){ // кесінділер O нүктесінде қиылысады
+  const O=P(0,0),A=P(-140,-62),C=P(140,62),B=P(-118,82),D=P(118,-82); const f=new Fig();
+  f.seg(A,C).seg(B,D).seg(A,B).seg(C,D).dot(O);
+  f.label(A,'A',O).label(B,'B',O).label(C,'C',O).label(D,'D',O).label(O,'O',[0,22]);
+  if(v===1){f.ticks(A,O,1).ticks(O,C,1).ticks(B,O,2).ticks(O,D,2).arc(O,A,B,1,18).arc(O,C,D,1,18);
+    f.txt(add(mid(A,B),P(-34,0)),'7 см');}
+  else{f.ticks(A,O,1).ticks(O,C,1).arc(A,O,B,1,26).arc(C,O,D,1,26);
+    f.txt(add(mid(A,B),P(-34,0)),'9 см');}
+  f.txt(add(mid(C,D),P(22,0)),'?');
+  return f.render(380);
+}
+function fig6(v){ // теңбүйірлі үшбұрыш, сыртқы бұрыш
+  const a=v===1?68:54; const {A,B,C}=tri(a,a,200); const G=cen(A,B,C); const f=new Fig();
+  f.poly([A,B,C]).label(A,'A',G).label(B,'B',G).label(C,'C',G).ticks(A,B,1).ticks(B,C,1);
+  if(v===1){const K=add(C,P(80,0)); f.seg(C,K).label(K,'K',[0,16]);
+    f.arc(C,K,B,1,22).angText(C,K,B,'112°',44).arc(A,C,B,1,24).angText(A,C,B,'?',42);}
+  else{const K=add(A,P(-80,0)); f.seg(K,A).label(K,'K',[0,16]);
+    f.arc(A,B,K,1,22).angText(A,B,K,'126°',44).arc(C,B,A,1,24).angText(C,B,A,'?',42);}
+  return f.render(380);
+}
+function fig7(v){ // теңбүйірлі үшбұрыштың табанына жүргізілген медиана
+  const a=v===1?58:52; const {A,B,C}=tri(a,a,230); const G=cen(A,B,C); const D=mid(A,C); const f=new Fig();
+  f.poly([A,B,C]).seg(B,D).dot(D).label(A,'A',G).label(B,'B',G).label(C,'C',G).label(D,'D',[0,17]);
+  f.ticks(A,B,1).ticks(B,C,1).ticks(A,D,2).ticks(D,C,2);
+  return f.render(340);
+}
+function fig8(v){ // теңқабырғалы үшбұрыш
+  const {A,B,C}=tri(60,60,210); const G=cen(A,B,C); const D=mid(A,C); const f=new Fig();
+  f.poly([A,B,C]).seg(B,D).dot(D).label(A,'A',G).label(B,'B',G).label(C,'C',G).label(D,'D',[0,17]);
+  f.ticks(A,B,1).ticks(B,C,1);
+  if(v===1) f.arc(B,A,D,1,30,true).arc(B,D,C,1,30,true); else f.right(D,C,B);
+  return f.render(300);
+}
+function fig10(v){ // дәлелдеу
+  const {A,B,C}=tri(55,55,230); const G=cen(A,B,C); const D=mid(A,C); const f=new Fig();
+  f.poly([A,B,C]).seg(B,D).dot(D).label(A,'A',G).label(B,'B',G).label(C,'C',G).label(D,'D',[0,17]);
+  f.ticks(A,B,1).ticks(B,C,1);
+  if(v===1) f.arc(B,A,D,1,30,true).arc(B,D,C,1,30,true); else f.ticks(A,D,2).ticks(D,C,2);
+  return f.render(320);
+}
+
+/* =====================================================================
+   ТАПСЫРМАЛАР
+   type: mcq — бір жауапты таңдау; sel — тізімнен таңдау; num — сандық жауап
+   group:true — балл = floor(дұрыс саны × балл / бөлік саны)
+   ===================================================================== */
+const SIGNS=['I белгісі (екі қабырғасы және олардың арасындағы бұрышы бойынша)',
+             'II белгісі (қабырғасы және оған іргелес екі бұрышы бойынша)',
+             'III белгісі (үш қабырғасы бойынша)'];
+const BY_ANG=['Сүйірбұрышты','Тікбұрышты','Доғалбұрышты'];
+const BY_SIDE=['Әртүрлі қабырғалы','Теңбүйірлі','Теңқабырғалы'];
+const SEGN=['медиана','биссектриса','биіктік'];
+const HEIGHTS=['Үшбұрыштың ішінде','Үшбұрыштың сыртында','Үшбұрыштың қабырғаларымен (катеттерімен) беттеседі'];
+const ANGS=['∠A','∠B','∠C'];
+const SIGNS_SHORT=['I белгісі','II белгісі','III белгісі'];
+
+const VARIANTS={
+1:[
+ {pts:2,title:'Үшбұрыш және оның түрлері',parts:[
+   {fig:()=>fig1(1),q:'Суреттегі ABC үшбұрышы бұрыштарына қарай қандай үшбұрыш?',type:'mcq',opts:BY_ANG,ans:2},
+   {q:'Қабырғалары 7 см, 7 см және 10 см болатын үшбұрыш қабырғаларына қарай қандай үшбұрыш?',type:'mcq',opts:BY_SIDE,ans:1}]},
+ {pts:2,group:true,title:'Үшбұрыштың медианасы, биссектрисасы, биіктігі',
+  text:'ABC үшбұрышында AD, BE және CF кесінділері жүргізілген. Суреттегі белгілер бойынша әр кесіндінің атауын таңдаңыз.',fig:()=>fig2(1),parts:[
+   {q:'AD — {sel}',type:'sel',opts:SEGN,ans:0},
+   {q:'BE — {sel}',type:'sel',opts:SEGN,ans:1},
+   {q:'CF — {sel}',type:'sel',opts:SEGN,ans:2}]},
+ {pts:1,title:'Үшбұрыштың биіктіктерінің орналасуы',parts:[
+   {q:'Доғалбұрышты үшбұрыштың сүйір бұрыштарының төбелерінен жүргізілген екі биіктігі қайда орналасады?',type:'mcq',opts:HEIGHTS,ans:1}]},
+ {pts:2,title:'Үшбұрыштар теңдігінің белгілері',
+  text:'Суреттегі белгілерді пайдаланып, △ABC = △A₁B₁C₁ теңдігі үшбұрыштар теңдігінің қай белгісі бойынша орындалатынын анықтаңыз.',parts:[
+   {fig:()=>fig4('SAS'),q:'Бірінші жұп үшбұрыш:',type:'mcq',opts:SIGNS,ans:0},
+   {fig:()=>fig4('ASA'),q:'Екінші жұп үшбұрыш:',type:'mcq',opts:SIGNS,ans:1}]},
+ {pts:2,title:'Үшбұрыштар теңдігінің белгілерін есептерде қолдану',
+  text:'AC және BD кесінділері O нүктесінде қиылысады, AO = OC, BO = OD, AB = 7 см.',fig:()=>fig5(1),parts:[
+   {q:'△AOB = △COD теңдігі үшбұрыштар теңдігінің қай белгісі бойынша орындалады?',type:'mcq',opts:SIGNS,ans:0},
+   {q:'CD кесіндісінің ұзындығын табыңыз (см).',type:'num',ans:7}]},
+ {pts:2,title:'Теңбүйірлі үшбұрыш және оның қасиеттері',parts:[
+   {fig:()=>fig6(1),q:'ABC — теңбүйірлі үшбұрыш, AB = BC. C төбесіндегі сыртқы бұрыш ∠BCK = 112°. A бұрышын табыңыз (градуспен).',type:'num',ans:68},
+   {q:'Теңбүйірлі үшбұрыштың периметрі 40 см, табаны 12 см. Бүйір қабырғасын табыңыз (см).',type:'num',ans:14}]},
+ {pts:2,title:'Теңбүйірлі үшбұрыштың қасиеттерін есептерде қолдану',
+  text:'ABC теңбүйірлі үшбұрышының (AB = BC) табанына BD медианасы жүргізілген, ∠ABC = 64°.',fig:()=>fig7(1),parts:[
+   {q:'∠ABD бұрышын табыңыз (градуспен).',type:'num',ans:32},
+   {q:'∠BDC бұрышын табыңыз (градуспен).',type:'num',ans:90}]},
+ {pts:2,title:'Теңқабырғалы үшбұрыш және оның қасиеттері',parts:[
+   {q:'Теңқабырғалы үшбұрыштың периметрі 27 см. Оның қабырғасын табыңыз (см).',type:'num',ans:9},
+   {fig:()=>fig8(1),q:'ABC — теңқабырғалы үшбұрыш, BD — B бұрышының биссектрисасы, AC = 12 см. AD кесіндісін табыңыз (см).',type:'num',ans:6}]},
+ {pts:2,title:'Үшбұрыштың қабырғалары мен бұрыштары арасындағы қатыстар',
+  text:'ABC үшбұрышында AB = 5 см, BC = 8 см, AC = 6 см.',parts:[
+   {q:'Үшбұрыштың ең үлкен бұрышын көрсетіңіз.',type:'mcq',opts:ANGS,ans:0},
+   {q:'Үшбұрыштың ең кіші бұрышын көрсетіңіз.',type:'mcq',opts:ANGS,ans:2}]},
+ {pts:3,title:'Дәлелдеуге берілген есеп',
+  text:'ABC үшбұрышында AB = BC, BD — B бұрышының биссектрисасы. △ABD = △CBD екенін дәлелдеңіз. Дәлелдеудегі бос орындарды толтырыңыз.',
+  fig:()=>fig10(1),proof:'1) AB = CB — шарт бойынша.',parts:[
+   {q:'2) ∠ABD = ∠CBD, себебі {sel}.',type:'sel',opts:['BD — биссектриса','BD — медиана','BD — биіктік'],ans:0},
+   {q:'3) BD — екі үшбұрышқа {sel}.',type:'sel',opts:['ортақ қабырға','ортақ бұрыш','табан'],ans:0},
+   {q:'4) Демек, △ABD = △CBD — үшбұрыштар теңдігінің {sel} бойынша.',type:'sel',opts:SIGNS_SHORT,ans:0}]}
+],
+2:[
+ {pts:2,title:'Үшбұрыш және оның түрлері',parts:[
+   {fig:()=>fig1(2),q:'Суреттегі ABC үшбұрышы бұрыштарына қарай қандай үшбұрыш?',type:'mcq',opts:BY_ANG,ans:0},
+   {q:'Қабырғалары 6 см, 8 см және 9 см болатын үшбұрыш қабырғаларына қарай қандай үшбұрыш?',type:'mcq',opts:BY_SIDE,ans:0}]},
+ {pts:2,group:true,title:'Үшбұрыштың медианасы, биссектрисасы, биіктігі',
+  text:'ABC үшбұрышында AD, BE және CF кесінділері жүргізілген. Суреттегі белгілер бойынша әр кесіндінің атауын таңдаңыз.',fig:()=>fig2(2),parts:[
+   {q:'AD — {sel}',type:'sel',opts:SEGN,ans:2},
+   {q:'BE — {sel}',type:'sel',opts:SEGN,ans:0},
+   {q:'CF — {sel}',type:'sel',opts:SEGN,ans:1}]},
+ {pts:1,title:'Үшбұрыштың биіктіктерінің орналасуы',parts:[
+   {q:'Тікбұрышты үшбұрыштың сүйір бұрыштарының төбелерінен жүргізілген екі биіктігі қайда орналасады?',type:'mcq',opts:HEIGHTS,ans:2}]},
+ {pts:2,title:'Үшбұрыштар теңдігінің белгілері',
+  text:'Суреттегі белгілерді пайдаланып, △ABC = △A₁B₁C₁ теңдігі үшбұрыштар теңдігінің қай белгісі бойынша орындалатынын анықтаңыз.',parts:[
+   {fig:()=>fig4('SSS'),q:'Бірінші жұп үшбұрыш:',type:'mcq',opts:SIGNS,ans:2},
+   {fig:()=>fig4('SAS_B'),q:'Екінші жұп үшбұрыш:',type:'mcq',opts:SIGNS,ans:0}]},
+ {pts:2,title:'Үшбұрыштар теңдігінің белгілерін есептерде қолдану',
+  text:'AC және BD кесінділері O нүктесінде қиылысады, AO = OC, ∠OAB = ∠OCD, AB = 9 см.',fig:()=>fig5(2),parts:[
+   {q:'△AOB = △COD теңдігі үшбұрыштар теңдігінің қай белгісі бойынша орындалады?',type:'mcq',opts:SIGNS,ans:1},
+   {q:'CD кесіндісінің ұзындығын табыңыз (см).',type:'num',ans:9}]},
+ {pts:2,title:'Теңбүйірлі үшбұрыш және оның қасиеттері',parts:[
+   {fig:()=>fig6(2),q:'ABC — теңбүйірлі үшбұрыш, AB = BC. A төбесіндегі сыртқы бұрыш ∠BAK = 126°. C бұрышын табыңыз (градуспен).',type:'num',ans:54},
+   {q:'Теңбүйірлі үшбұрыштың периметрі 36 см, бүйір қабырғасы 13 см. Табанын табыңыз (см).',type:'num',ans:10}]},
+ {pts:2,title:'Теңбүйірлі үшбұрыштың қасиеттерін есептерде қолдану',
+  text:'ABC теңбүйірлі үшбұрышының (AB = BC) табанына BD медианасы жүргізілген, AC = 18 см, ∠ABD = 38°.',fig:()=>fig7(2),parts:[
+   {q:'∠ABC бұрышын табыңыз (градуспен).',type:'num',ans:76},
+   {q:'AD кесіндісін табыңыз (см).',type:'num',ans:9}]},
+ {pts:2,title:'Теңқабырғалы үшбұрыш және оның қасиеттері',parts:[
+   {q:'Теңқабырғалы үшбұрыштың қабырғасы 11 см. Оның периметрін табыңыз (см).',type:'num',ans:33},
+   {fig:()=>fig8(2),q:'ABC — теңқабырғалы үшбұрыш, BD — биіктік, AB = 14 см. DC кесіндісін табыңыз (см).',type:'num',ans:7}]},
+ {pts:2,title:'Үшбұрыштың қабырғалары мен бұрыштары арасындағы қатыстар',
+  text:'ABC үшбұрышында AB = 9 см, BC = 7 см, AC = 4 см.',parts:[
+   {q:'Үшбұрыштың ең үлкен бұрышын көрсетіңіз.',type:'mcq',opts:ANGS,ans:2},
+   {q:'Үшбұрыштың ең кіші бұрышын көрсетіңіз.',type:'mcq',opts:ANGS,ans:1}]},
+ {pts:3,title:'Дәлелдеуге берілген есеп',
+  text:'ABC үшбұрышында AB = BC, D нүктесі — AC қабырғасының ортасы. △ABD = △CBD екенін дәлелдеңіз. Дәлелдеудегі бос орындарды толтырыңыз.',
+  fig:()=>fig10(2),proof:'1) AB = CB — шарт бойынша.',parts:[
+   {q:'2) AD = CD, себебі {sel}.',type:'sel',opts:['D — AC қабырғасының ортасы','BD — биссектриса','BD — биіктік'],ans:0},
+   {q:'3) BD — екі үшбұрышқа {sel}.',type:'sel',opts:['ортақ қабырға','ортақ бұрыш','табан'],ans:0},
+   {q:'4) Демек, △ABD = △CBD — үшбұрыштар теңдігінің {sel} бойынша.',type:'sel',opts:SIGNS_SHORT,ans:2}]}
+]};
+const PL=['а)','ә)','б)','в)'];
+
+
+/* =====================================================================
+   Мұғалімге: оқу мақсаттары, критерийлер, дескрипторлар, шешімдер
+   ===================================================================== */
+const GOALS=[
+ ['7.1.1.13 үшбұрыштардың түрлерін ажырату; 7.1.1.14 теңқабырғалы, теңбүйірлі және тікбұрышты үшбұрыштардың элементтерін білу','Үшбұрыштарды бұрыштары және қабырғалары бойынша жіктейді'],
+ ['7.1.1.12 үшбұрыштың медианасы, биссектрисасы, биіктігі анықтамаларын білу','Үшбұрыштың медианасын, биссектрисасын және биіктігін ажыратады'],
+ ['7.1.1.15 сүйірбұрышты, тікбұрышты және доғалбұрышты үшбұрыштарда биіктіктердің орналасуын салыстыру','Әртүрлі үшбұрыштарда биіктіктердің орналасуын анықтайды'],
+ ['7.1.1.21 үшбұрыштар теңдігінің белгілерін білу және дәлелдеу','Үшбұрыштар теңдігінің белгілерін таниды'],
+ ['7.1.1.22 есептерді есептеуге және дәлелдеуге шығаруда үшбұрыштар теңдігінің белгілерін қолдану','Үшбұрыштар теңдігінің белгілерін есеп шығаруда қолданады'],
+ ['7.1.1.23 теңбүйірлі үшбұрыштың қасиеттері мен белгілерін қолдану','Теңбүйірлі үшбұрыштың қасиеттерін қолданады'],
+ ['7.1.1.23 теңбүйірлі үшбұрыштың қасиеттері мен белгілерін қолдану','Теңбүйірлі үшбұрыштың табанына жүргізілген медиананың қасиетін қолданады'],
+ ['7.1.1.24 есептерді шығаруда теңқабырғалы үшбұрыштың қасиеттерін қолдану','Теңқабырғалы үшбұрыштың қасиеттерін қолданады'],
+ ['7.1.1.23 үшбұрыштың қабырғалары мен бұрыштары арасындағы қатыстар','Үшбұрыштың қабырғалары мен бұрыштары арасындағы қатысты қолданады'],
+ ['7.1.1.22 есептерді дәлелдеуге шығаруда үшбұрыштар теңдігінің белгілерін қолдану','Үшбұрыштар теңдігін дәлелдейді']
+];
+
+const SOL={
+1:[
+ {desc:[['үшбұрыштың түрін бұрыштары бойынша анықтайды',1],['үшбұрыштың түрін қабырғалары бойынша анықтайды',1]],
+  kz:'а) 110° > 90°, яғни үшбұрыштың бір бұрышы доғал → <b>доғалбұрышты</b>. ә) 7 см = 7 см, екі қабырғасы тең → <b>теңбүйірлі</b>.',
+  ru:'а) Угол 110° тупой → треугольник тупоугольный. ә) Две стороны равны (7 = 7) → равнобедренный.'},
+ {desc:[['үш кесіндінің атауын дұрыс анықтайды',2],['екі кесіндінің атауын дұрыс анықтайды',1]],
+  kz:'BD = DC (бірдей сызықшалар) → D — BC-ның ортасы, сондықтан AD — <b>медиана</b>. ∠ABE = ∠EBC → BE — <b>биссектриса</b>. CF ⟂ AB (тік бұрыш белгісі) → CF — <b>биіктік</b>.',
+  ru:'BD = DC → AD — медиана; ∠ABE = ∠EBC → BE — биссектриса; CF ⟂ AB → CF — высота. Баллы: 3 верных — 2 б., 2 верных — 1 б.'},
+ {desc:[['доғалбұрышты үшбұрышта биіктіктердің орналасуын анықтайды',1]],
+  kz:'Доғалбұрышты үшбұрыштың сүйір бұрыштарының төбелерінен түсірілген биіктіктер қарсы жатқан қабырғалардың <b>жалғасына</b> түседі, яғни <b>үшбұрыштың сыртында</b> жатады. Доғал бұрыштан түсірілген биіктік қана ішінде болады.',
+  ru:'В тупоугольном треугольнике высоты из вершин острых углов падают на продолжения сторон — лежат вне треугольника.'},
+ {desc:[['суреттегі белгілер бойынша I белгіні таниды',1],['суреттегі белгілер бойынша II белгіні таниды',1]],
+  kz:'а) AB = A₁B₁, AC = A₁C₁ және олардың арасындағы ∠A = ∠A₁ → <b>I белгі</b>. ә) AC = A₁C₁, оған іргелес ∠A = ∠A₁ және ∠C = ∠C₁ → <b>II белгі</b>.',
+  ru:'а) Две стороны и угол между ними → I признак. ә) Сторона и два прилежащих угла → II признак.'},
+ {desc:[['үшбұрыштар теңдігінің белгісін (I белгі) анықтайды',1],['үшбұрыштардың теңдігінен CD ұзындығын табады',1]],
+  kz:'AO = OC, BO = OD (шарт), ∠AOB = ∠COD (вертикаль бұрыштар) → △AOB = △COD <b>I белгі</b> бойынша. Тең үшбұрыштардың сәйкес қабырғалары тең: CD = AB = <b>7 см</b>.',
+  ru:'AO = OC, BO = OD, ∠AOB = ∠COD как вертикальные → треугольники равны по I признаку, значит CD = AB = 7 см.'},
+ {desc:[['сыбайлас бұрыштар мен теңбүйірлі үшбұрыштың табанындағы бұрыштардың теңдігін қолданып ∠A табады',1],['теңбүйірлі үшбұрыштың бүйір қабырғасын периметр арқылы табады',1]],
+  kz:'а) ∠BCA = 180° − 112° = 68° (сыбайлас бұрыштар). Теңбүйірлі үшбұрыштың табанындағы бұрыштары тең: ∠A = ∠C = <b>68°</b>. ә) Бүйір қабырға a: 2a + 12 = 40, 2a = 28, a = <b>14 см</b>.',
+  ru:'а) Смежный угол: 180° − 112° = 68°; углы при основании равны → ∠A = 68°. ә) 2a + 12 = 40 → a = 14 см.'},
+ {desc:[['табанына жүргізілген медиана биссектриса болатынын қолданады',1],['табанына жүргізілген медиана биіктік болатынын қолданады',1]],
+  kz:'Теңбүйірлі үшбұрыштың табанына жүргізілген медиана — әрі биссектриса, әрі биіктік. а) ∠ABD = 64° : 2 = <b>32°</b>. ә) BD ⟂ AC, ∠BDC = <b>90°</b>.',
+  ru:'Медиана к основанию равнобедренного треугольника является биссектрисой и высотой: ∠ABD = 32°, ∠BDC = 90°.'},
+ {desc:[['теңқабырғалы үшбұрыштың қабырғасын периметр арқылы табады',1],['теңқабырғалы үшбұрыштың биссектрисасы медиана болатынын қолданады',1]],
+  kz:'а) Барлық қабырғасы тең: a = 27 : 3 = <b>9 см</b>. ә) Теңқабырғалы үшбұрыштың биссектрисасы медиана да болады, D — AC-ның ортасы: AD = 12 : 2 = <b>6 см</b>.',
+  ru:'а) 27 : 3 = 9 см. ә) Биссектриса равностороннего треугольника является медианой → AD = 6 см.'},
+ {desc:[['ең үлкен қабырғаға қарсы ең үлкен бұрыш жататынын қолданады',1],['ең кіші қабырғаға қарсы ең кіші бұрыш жататынын қолданады',1]],
+  kz:'Үшбұрышта үлкен қабырғаға қарсы үлкен бұрыш жатады. а) Ең үлкен қабырға BC = 8 см, оған қарсы <b>∠A</b>. ә) Ең кіші қабырға AB = 5 см, оған қарсы <b>∠C</b>.',
+  ru:'Против большей стороны лежит больший угол: наибольшая сторона BC → ∠A; наименьшая AB → ∠C.'},
+ {desc:[['бұрыштардың теңдігін биссектриса анықтамасы арқылы негіздейді',1],['ортақ қабырғаны көрсетеді',1],['үшбұрыштар теңдігінің I белгісін қолданып қорытынды жасайды',1]],
+  kz:'1) AB = CB — шарт бойынша. 2) ∠ABD = ∠CBD, себебі <b>BD — биссектриса</b>. 3) BD — <b>ортақ қабырға</b>. 4) Екі қабырғасы және олардың арасындағы бұрышы бойынша △ABD = △CBD — <b>I белгі</b>.',
+  ru:'Две стороны (AB = CB, BD — общая) и угол между ними (∠ABD = ∠CBD) → равенство по I признаку.'}
+],
+2:[
+ {desc:[['үшбұрыштың түрін бұрыштары бойынша анықтайды',1],['үшбұрыштың түрін қабырғалары бойынша анықтайды',1]],
+  kz:'а) 50°, 60°, 70° — барлық бұрыштары сүйір → <b>сүйірбұрышты</b>. ә) 6 см, 8 см, 9 см — тең қабырғалары жоқ → <b>әртүрлі қабырғалы</b>.',
+  ru:'а) Все углы острые → остроугольный. ә) Равных сторон нет → разносторонний.'},
+ {desc:[['үш кесіндінің атауын дұрыс анықтайды',2],['екі кесіндінің атауын дұрыс анықтайды',1]],
+  kz:'AD ⟂ BC (тік бұрыш белгісі) → AD — <b>биіктік</b>. AE = EC → E — AC-ның ортасы, BE — <b>медиана</b>. ∠ACF = ∠FCB → CF — <b>биссектриса</b>.',
+  ru:'AD ⟂ BC → высота; AE = EC → BE — медиана; ∠ACF = ∠FCB → CF — биссектриса. Баллы: 3 верных — 2 б., 2 верных — 1 б.'},
+ {desc:[['тікбұрышты үшбұрышта биіктіктердің орналасуын анықтайды',1]],
+  kz:'Тікбұрышты үшбұрышта сүйір бұрыштың төбесінен екінші катетке түсірілген перпендикуляр — сол катеттің өзі. Сондықтан екі биіктік <b>катеттермен беттеседі</b>.',
+  ru:'В прямоугольном треугольнике высоты из вершин острых углов совпадают с катетами.'},
+ {desc:[['суреттегі белгілер бойынша III белгіні таниды',1],['суреттегі белгілер бойынша I белгіні таниды',1]],
+  kz:'а) AB = A₁B₁, BC = B₁C₁, AC = A₁C₁ → <b>III белгі</b>. ә) BA = B₁A₁, BC = B₁C₁ және олардың арасындағы ∠B = ∠B₁ → <b>I белгі</b>.',
+  ru:'а) Три стороны → III признак. ә) Две стороны и угол между ними → I признак.'},
+ {desc:[['үшбұрыштар теңдігінің белгісін (II белгі) анықтайды',1],['үшбұрыштардың теңдігінен CD ұзындығын табады',1]],
+  kz:'AO = OC, ∠OAB = ∠OCD (шарт), ∠AOB = ∠COD (вертикаль бұрыштар) → △AOB = △COD <b>II белгі</b> бойынша (қабырға және оған іргелес екі бұрыш). Демек CD = AB = <b>9 см</b>.',
+  ru:'Сторона AO = OC и прилежащие к ней углы (∠OAB = ∠OCD, вертикальные ∠AOB = ∠COD) → II признак; CD = AB = 9 см.'},
+ {desc:[['сыбайлас бұрыштар мен теңбүйірлі үшбұрыштың табанындағы бұрыштардың теңдігін қолданып ∠C табады',1],['теңбүйірлі үшбұрыштың табанын периметр арқылы табады',1]],
+  kz:'а) ∠BAC = 180° − 126° = 54° (сыбайлас бұрыштар). Табанындағы бұрыштар тең: ∠C = ∠A = <b>54°</b>. ә) Табаны: 36 − 2 · 13 = <b>10 см</b>.',
+  ru:'а) 180° − 126° = 54°; углы при основании равны → ∠C = 54°. ә) 36 − 26 = 10 см.'},
+ {desc:[['табанына жүргізілген медиана биссектриса болатынын қолданады',1],['медиана табанды тең екіге бөлетінін қолданады',1]],
+  kz:'Табанына жүргізілген медиана — биссектриса: а) ∠ABC = 2 · 38° = <b>76°</b>. ә) D — AC-ның ортасы: AD = 18 : 2 = <b>9 см</b>.',
+  ru:'Медиана к основанию — биссектриса: ∠ABC = 76°; медиана делит основание пополам: AD = 9 см.'},
+ {desc:[['теңқабырғалы үшбұрыштың периметрін табады',1],['теңқабырғалы үшбұрыштың биіктігі медиана болатынын қолданады',1]],
+  kz:'а) P = 3 · 11 = <b>33 см</b>. ә) Теңқабырғалы үшбұрыштың биіктігі медиана да болады; AC = AB = 14 см, DC = 14 : 2 = <b>7 см</b>.',
+  ru:'а) 3 · 11 = 33 см. ә) Высота равностороннего треугольника — медиана: DC = 14 : 2 = 7 см.'},
+ {desc:[['ең үлкен қабырғаға қарсы ең үлкен бұрыш жататынын қолданады',1],['ең кіші қабырғаға қарсы ең кіші бұрыш жататынын қолданады',1]],
+  kz:'а) Ең үлкен қабырға AB = 9 см, оған қарсы <b>∠C</b>. ә) Ең кіші қабырға AC = 4 см, оған қарсы <b>∠B</b>.',
+  ru:'Наибольшая сторона AB → ∠C; наименьшая AC → ∠B.'},
+ {desc:[['AD = CD теңдігін негіздейді',1],['ортақ қабырғаны көрсетеді',1],['үшбұрыштар теңдігінің III белгісін қолданып қорытынды жасайды',1]],
+  kz:'1) AB = CB — шарт бойынша. 2) AD = CD, себебі <b>D — AC қабырғасының ортасы</b>. 3) BD — <b>ортақ қабырға</b>. 4) Үш қабырғасы бойынша △ABD = △CBD — <b>III белгі</b>.',
+  ru:'Три пары равных сторон (AB = CB, AD = CD, BD — общая) → равенство по III признаку.'}
+]};
+
+/* =====================================================================
+   Көрсету
+   ===================================================================== */
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function ansText(p){return p.type==='num'?String(p.ans):p.opts[p.ans];}
+function partLabel(t,j,p){return (t.parts.length>1&&p.type!=='sel')?PL[j]:(t.parts.length>1?String(j+1)+')':'');}
+
+function renderVariant(v){
+  const T=VARIANTS[v], S=SOL[v]; let h=`<div class="vblock"><div class="vtitle">${v}-нұсқа</div>`;
+
+  // 1. Критерийлер
+  h+=`<div class="card"><h2 class="sec">Бағалау критерийлері мен дескрипторлар <span class="ru" style="font-size:15px">(критерии и дескрипторы)</span></h2>
+  <table><tr><th>№</th><th>Оқу мақсаты</th><th>Бағалау критерийі</th><th>Дескриптор<br>Білім алушы</th><th>Балл</th></tr>`;
+  T.forEach((t,i)=>{
+    const d=S[i].desc; const rs=d.length;
+    d.forEach((x,k)=>{
+      h+='<tr>';
+      if(k===0) h+=`<td class="c" rowspan="${rs}">${i+1}</td><td rowspan="${rs}">${esc(GOALS[i][0])}</td><td rowspan="${rs}">${esc(GOALS[i][1])}</td>`;
+      h+=`<td>– ${esc(x[0])};</td><td class="c">${x[1]}</td></tr>`;
+    });
+  });
+  h+=`<tr><td colspan="4" style="text-align:right"><b>Жалпы балл</b></td><td class="c"><b>${T.reduce((s,t)=>s+t.pts,0)}</b></td></tr></table>
+  <p class="ru" style="font-size:14px;margin:8px 0 0">2-тапсырмада бір жолдағы дескрипторлар бір-бірін жоққа шығарады: 3 дұрыс — 2 балл, 2 дұрыс — 1 балл, 0–1 дұрыс — 0 балл. Бетті жиыстырған жағдайда жалпы балдан 1 балл шегеріледі.</p></div>`;
+
+  // 2. Кілт
+  h+=`<div class="card"><h2 class="sec">Жауаптар кілті <span class="ru" style="font-size:15px">(ключ ответов)</span></h2><table><tr><th>№</th><th>Жауап</th><th>Балл</th></tr>`;
+  T.forEach((t,i)=>{
+    const a=t.parts.map((p,j)=>`${partLabel(t,j,p)} ${esc(ansText(p))}`.trim()).join('; &nbsp;');
+    h+=`<tr><td class="c">${i+1}</td><td>${a}</td><td class="c">${t.pts}</td></tr>`;
+  });
+  h+=`</table></div>`;
+
+  // 3. Шешімдер
+  h+=`<h2 class="sec" style="margin-top:18px">Тапсырмалардың шешімі <span class="ru" style="font-size:15px">(разбор заданий)</span></h2>`;
+  T.forEach((t,i)=>{
+    h+=`<section class="task"><div class="task-h"><h3>${i+1}-тапсырма</h3><span class="pts">${t.pts} балл</span></div>`;
+    h+=`<p class="goal">${esc(GOALS[i][0])}</p>`;
+    if(t.text) h+=`<p>${esc(t.text)}</p>`;
+    if(t.fig) h+=`<div class="figbox">${t.fig()}</div>`;
+    if(t.proof) h+=`<p>${esc(t.proof)}</p>`;
+    t.parts.forEach((p,j)=>{
+      h+=`<div class="part">`;
+      if(p.fig) h+=`<div class="figbox">${p.fig()}</div>`;
+      if(p.type==='sel'){
+        const [a,b]=p.q.split('{sel}');
+        h+=`<div>${esc(a)}<span class="fill">${esc(p.opts[p.ans])}</span>${esc(b||'')}</div>`;
+      }else{
+        const pl=t.parts.length>1?`<b style="color:var(--accent)">${PL[j]}</b> `:'';
+        h+=`<div>${pl}${esc(p.q)}</div>`;
+        if(p.type==='mcq') h+=`<ul class="opts">${p.opts.map((o,n)=>`<li class="${n===p.ans?'ok':''}">${esc(o)}</li>`).join('')}</ul>`;
+        else h+=`<span class="ans">Жауабы: ${p.ans}</span>`;
+      }
+      h+=`</div>`;
+    });
+    h+=`<div class="sol"><p><b class="t">Шешуі:</b> ${S[i].kz}</p><p class="ru">${esc(S[i].ru)}</p></div>`;
+    h+=`<table class="desc"><tr><th>Дескриптор</th><th>Балл</th></tr>${S[i].desc.map(x=>`<tr><td>${esc(x[0])}</td><td>${x[1]}</td></tr>`).join('')}</table>`;
+    h+=`</section>`;
+  });
+  return h+`</div>`;
+}
+
+const SCALE=`<div class="card" style="margin-top:18px"><h2 class="sec">Балды бағаға ауыстыру шкаласы <span class="ru" style="font-size:15px">(перевод баллов в оценку)</span></h2>
+<table><tr><th>Пайыз</th><th>Балл (20-дан)</th><th>Баға</th></tr>
+<tr><td class="c">0 – 39%</td><td class="c">0 – 7</td><td class="c">«2»</td></tr>
+<tr><td class="c">40 – 64%</td><td class="c">8 – 12</td><td class="c">«3»</td></tr>
+<tr><td class="c">65 – 84%</td><td class="c">13 – 16</td><td class="c">«4»</td></tr>
+<tr><td class="c">85 – 100%</td><td class="c">17 – 20</td><td class="c">«5»</td></tr></table></div>`;
+
+function show(v){
+  document.getElementById('out').innerHTML=(v===0?renderVariant(1)+renderVariant(2):renderVariant(v))+SCALE;
+  document.querySelectorAll('.tabs button[data-v]').forEach(b=>b.classList.toggle('on',Number(b.dataset.v)===v));
+}
+document.querySelectorAll('.tabs button[data-v]').forEach(b=>b.addEventListener('click',()=>show(Number(b.dataset.v))));
+window.addEventListener('beforeprint',()=>show(0));
+show(1);
+</script>
+</body>
+</html>
